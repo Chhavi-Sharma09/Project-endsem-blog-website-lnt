@@ -1,0 +1,36 @@
+*{
+  color: white;
+}
+section{
+  padding: 20px;
+  font-family: roboto condensed;
+}
+p{
+  padding-left: 20px;
+  padding-bottom: 10px;
+}
+h3{
+  padding-left: 20px;
+}
+img{
+  width: 1000px;
+}
+.img-cont{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+body{
+  background-color: black;
+}
+a{
+  text-decoration: none;
+  color: inherit;
+}
+.back-to-home{
+  color: white;
+  font-size: 20px;
+  font-family: anton;
+  margin: 20px;
+  border-bottom: solid 1px white;
+}
